@@ -6,7 +6,16 @@
 `akinax-watchdog-quality-auditor--t172` projesi için modüler bileşenler, güvenlik/sınır kontrolleri ve doğrulama adımları tek depoda birleştirilmiştir.
 
 ## Üretilen Dosyalar
+- `README.md`
+- `app.js`
 - `config.py`
+- `core_engine.py`
+- `guard_monitor.py`
+- `index.html`
+- `models.py`
+- `service_api.py`
+- `styles.css`
+- `test_suite.py`
 
 ## Küme Ekip Rolleri (10-Node)
 | Düğüm | Uzmanlık Rolü | Odak Dosya |
